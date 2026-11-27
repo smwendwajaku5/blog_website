@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7f2">
+    <meta name="description" content="JobTrail finds trusted remote work, flexible roles, and practical resources for building a rewarding career from anywhere.">
+    <title>JobTrail — Work worth finding</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <p>New remote roles added every week</p>
+      <a href="#jobs">Browse opportunities <span aria-hidden="true">↗</span></a>
+    </div>
+
+    <header class="site-header">
+      <a class="wordmark" href="#" aria-label="JobTrail home">
+        <span class="wordmark-icon" aria-hidden="true">
+          <svg viewBox="0 0 34 34" fill="none">
+            <path d="M5 27 14 8l5 11 4-7 6 15H5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+            <circle cx="14" cy="8" r="2.5" fill="currentColor"/>
+          </svg>
+        </span>
+        <span>JobTrail<span class="wordmark-period">.</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Open menu</span>
+        <span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#jobs">Find jobs</a>
+        <a href="#career">Career guides</a>
+        <a href="#alerts">Job alerts</a>
+      </nav>
+
+      <label class="search-box">
+        <span class="sr-only">Search jobs</span>
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <circle cx="8.8" cy="8.8" r="5.8" stroke="currentColor" stroke-width="1.5"/>
+          <path d="m13.2 13.2 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <input id="story-search" type="search" placeholder="Search jobs" autocomplete="off">
+      </label>
+    </header>
+
+    <main>
+      <section class="Qi page-width" id="career">
+        <div class="Qi-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Work from anywhere</p>
+          <h1>Find work that<br><em>moves you</em> forward.</h1>
+          <p class="Qi-description">Handpicked remote roles, flexible opportunities, and clear career resources — so your next step feels possible.</p>
+          <a class="text-link" href="#jobs">Explore jobs <span aria-hidden="true">↓</span></a>
+          <div class="Qi-note">
+            <span class="note-mark" aria-hidden="true">↗</span>
+            <p>Curated, not crowded.<br>Fresh opportunities weekly.</p>
+          </div>
+        </div>
+        <div class="Qi-visual">
+          <img
+            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=1400&amp;q=85"
+            alt="A bright and welcoming modern workplace"
+            fetchpriority="high">
+          <div class="image-caption">
+            <span>REMOTE WORK, REAL POSSIBILITIES</span>
+            <span>NEW OPPORTUNITIES WEEKLY</span>
+          </div>
+          <span class="Qi-stamp" aria-hidden="true">your next<br>chapter<span>↗</span></span>
+        </div>
+      </section>
+
+      <section class="stories-section page-width" id="jobs">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> Opportunities worth your time</p>
+            <h2>Find your <em>next role.</em></h2>
+          </div>
+          <p class="section-aside">Remote-friendly roles for<br>talent in every field.</p>
+        </div>
+
+        <div class="category-bar" aria-label="Filter jobs by category">
+          <span class="category-label">SHOW</span>
+          <button class="category-button is-active" type="button" data-category="all" aria-pressed="true">All roles <span>06</span></button>
+          <button class="category-button" type="button" data-category="marketing" aria-pressed="false">Marketing <span>01</span></button>
+          <button class="category-button" type="button" data-category="design" aria-pressed="false">Design <span>01</span></button>
+          <button class="category-button" type="button" data-category="technology" aria-pressed="false">Technology <span>02</span></button>
+          <button class="category-button" type="button" data-category="customer support" aria-pressed="false">Support <span>01</span></button>
+          <button class="category-button" type="button" data-category="writing" aria-pressed="false">Writing <span>01</span></button>
+        </div>
+
+        <p class="results-message" id="results-message" aria-live="polite"></p>
+
+        <div class="story-grid" id="story-grid">
+          <article class="story-card story-card-featured" data-category="technology">
+            <button class="story-image image-button" type="button" data-story="engineer" aria-label="View Senior Frontend Engineer role">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Developer working at a desk">
+              <span class="image-tag">FEATURED ROLE</span>
+            </button>
+            <div class="story-meta"><span>TECHNOLOGY</span><span>$100K–$135K</span></div>
+            <h3><button class="story-title" type="button" data-story="engineer">Senior Frontend Engineer</button></h3>
+            <p class="story-excerpt">Northwind Labs · Remote — US · Full-time</p>
+            <div class="story-byline"><span class="author-avatar avatar-olive">N</span><span>Posted 2 days ago</span><span class="byline-dot">·</span><time datetime="2026-11-25">Actively hiring</time></div>
+          </article>
+
+          <article class="story-card" data-category="design">
+            <button class="story-image image-button" type="button" data-story="designer" aria-label="View Product Designer role">
+              <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="A product design workspace">
+              <span class="image-tag">REMOTE FRIENDLY</span>
+            </button>
+            <div class="story-meta"><span>DESIGN</span><span>$85K–$110K</span></div>
+            <h3><button class="story-title" type="button" data-story="designer">Product Designer</button></h3>
+            <p class="story-excerpt">Atlas Studio · Hybrid — London · Full-time</p>
+            <div class="story-byline"><span class="author-avatar avatar-rose">A</span><span>Posted 4 days ago</span><span class="byline-dot">·</span><time datetime="2026-11-23">2 openings</time></div>
+          </article>
+
+          <article class="story-card" data-category="marketing">
+            <button class="story-image image-button" type="button" data-story="marketing" aria-label="View Growth Marketing Manager role">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Marketing team collaborating in a meeting">
+              <span class="image-tag">GROWING TEAM</span>
+            </button>
+            <div class="story-meta"><span>MARKETING</span><span>$75K–$95K</span></div>
+            <h3><button class="story-title" type="button" data-story="marketing">Growth Marketing Manager</button></h3>
+            <p class="story-excerpt">Goodday Co. · Remote — Global · Contract</p>
+            <div class="story-byline"><span class="author-avatar avatar-blue">G</span><span>Posted 1 week ago</span><span class="byline-dot">·</span><time datetime="2026-11-20">Contract</time></div>
+          </article>
+
+          <article class="story-card" data-category="customer support">
+            <button class="story-image image-button" type="button" data-story="support" aria-label="View Customer Success Specialist role">
+              <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="A friendly team working together">
+              <span class="image-tag">WORK FROM HOME</span>
+            </button>
+            <div class="story-meta"><span>CUSTOMER SUPPORT</span><span>$48K–$62K</span></div>
+            <h3><button class="story-title" type="button" data-story="support">Customer Success Specialist</button></h3>
+            <p class="story-excerpt">Brightdesk · Remote — Europe · Full-time</p>
+            <div class="story-byline"><span class="author-avatar avatar-gold">B</span><span>Posted 3 days ago</span><span class="byline-dot">·</span><time datetime="2026-11-24">Great benefits</time></div>
+          </article>
+
+          <article class="story-card" data-category="writing">
+            <button class="story-image image-button" type="button" data-story="writer" aria-label="View B2B Content Strategist role">
+              <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Notebook and writing tools on a desk">
+              <span class="image-tag">FLEXIBLE HOURS</span>
+            </button>
+            <div class="story-meta"><span>WRITING</span><span>$55K–$72K</span></div>
+            <h3><button class="story-title" type="button" data-story="writer">B2B Content Strategist</button></h3>
+            <p class="story-excerpt">Paperlane · Remote — US · Full-time</p>
+            <div class="story-byline"><span class="author-avatar avatar-plum">P</span><span>Posted 5 days ago</span><span class="byline-dot">·</span><time datetime="2026-11-22">Flexible schedule</time></div>
+          </article>
+
+          <article class="story-card" data-category="technology">
+            <button class="story-image image-button" type="button" data-story="analyst" aria-label="View Junior Data Analyst role">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Analytics dashboard on a screen">
+              <span class="image-tag">ENTRY LEVEL</span>
+            </button>
+            <div class="story-meta"><span>TECHNOLOGY</span><span>$65K–$82K</span></div>
+            <h3><button class="story-title" type="button" data-story="analyst">Junior Data Analyst</button></h3>
+            <p class="story-excerpt">Metric Works · Remote — Canada · Full-time</p>
+            <div class="story-byline"><span class="author-avatar avatar-olive">M</span><span>Posted 6 days ago</span><span class="byline-dot">·</span><time datetime="2026-11-21">Training provided</time></div>
+          </article>
+        </div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <span aria-hidden="true">↗</span>
+          <h3>No matching roles yet.</h3>
+          <p>Try another search or browse all opportunities.</p>
+          <button class="text-link reset-filters" type="button">Show all roles <span aria-hidden="true">↗</span></button>
+        </div>
+      </section>
+
+      <section class="newsletter page-width" id="alerts">
+        <div class="newsletter-art" aria-hidden="true">
+          <span class="sun-mark">↗</span>
+          <span class="orbit orbit-one"></span>
+          <span class="orbit orbit-two"></span>
+        </div>
+        <div class="newsletter-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Fresh roles, straight to you</p>
+          <h2>Never miss<br>the <em>right role.</em></h2>
+          <p>Get a short weekly roundup of strong remote and flexible opportunities selected for you.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <label class="sr-only" for="email-address">Your email address</label>
+            <input id="email-address" type="email" placeholder="Your email address" required>
+            <button type="submit">Get alerts <span aria-hidden="true">↗</span></button>
+          </form>
+          <p class="form-message" id="form-message" aria-live="polite">One useful email each week. Unsubscribe anytime.</p>
+        </div>
+        <div class="newsletter-side-note">NEW WORK<br>NEW ROUTINES<br>NEW POSSIBILITIES <span>↗</span></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="#">
+        <span class="wordmark-icon" aria-hidden="true">
+          <svg viewBox="0 0 34 34" fill="none">
+            <path d="M5 27 14 8l5 11 4-7 6 15H5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+            <circle cx="14" cy="8" r="2.5" fill="currentColor"/>
+          </svg>
+        </span>
+        <span>JobTrail<span class="wordmark-period">.</span></span>
+      </a>
+      <p>Better work starts with a better next step.</p>
+      <span class="footer-copy">© JOBTRAIL 2026</span>
+    </footer>
+
+    <dialog class="story-dialog" id="story-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="Close role details">×</button>
+      <p class="eyebrow" id="dialog-category"></p>
+      <h2 id="dialog-title"></h2>
+      <p class="dialog-byline" id="dialog-byline"></p>
+      <div class="dialog-content" id="dialog-content"></div>
+      <a class="dialog-apply" id="dialog-apply" href="https://www.linkedin.com/jobs/" target="_blank" rel="noopener noreferrer">View open roles <span aria-hidden="true">↗</span></a>
+      <span class="dialog-endmark" aria-hidden="true">↗</span>
+    </dialog>
+  </body>
+</html>
